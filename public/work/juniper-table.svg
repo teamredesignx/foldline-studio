@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Juniper Table (fictitious sample project)">
+  <rect width="1200" height="800" fill="#c5d6c9"/>
+  <rect x="70" y="90" width="1060" height="620" rx="28" fill="#c5d6c9" stroke="#1d3a31" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M70 160 H1130" stroke="#1d3a31" stroke-opacity=".3" stroke-width="2"/>
+  <circle cx="112" cy="125" r="9" fill="#1d3a31" fill-opacity=".45"/><circle cx="146" cy="125" r="9" fill="#1d3a31" fill-opacity=".3"/><circle cx="180" cy="125" r="9" fill="#1d3a31" fill-opacity=".2"/>
+  
+    <rect x="120" y="200" width="960" height="190" rx="22" fill="#1d3a31" fill-opacity=".14"/>
+    <rect x="160" y="240" width="420" height="30" rx="15" fill="#1d3a31" fill-opacity="0.85"/><rect x="160" y="292" width="300" height="24" rx="12" fill="#1d3a31" fill-opacity="0.55"/>
+    <circle cx="960" cy="295" r="62" fill="#e8481c"/>
+    <rect x="120" y="430" width="300" height="210" rx="18" fill="#1d3a31" fill-opacity="0.1"/><circle cx="160" cy="470" r="14" fill="#e8481c"/><rect x="150" y="520" width="200" height="14" rx="7" fill="#1d3a31" fill-opacity="0.6"/><rect x="150" y="552" width="150" height="14" rx="7" fill="#1d3a31" fill-opacity="0.35"/><rect x="450" y="430" width="300" height="210" rx="18" fill="#1d3a31" fill-opacity="0.16"/><circle cx="490" cy="470" r="14" fill="#e8481c"/><rect x="480" y="520" width="200" height="14" rx="7" fill="#1d3a31" fill-opacity="0.6"/><rect x="480" y="552" width="150" height="14" rx="7" fill="#1d3a31" fill-opacity="0.35"/><rect x="780" y="430" width="300" height="210" rx="18" fill="#1d3a31" fill-opacity="0.22"/><circle cx="820" cy="470" r="14" fill="#e8481c"/><rect x="810" y="520" width="200" height="14" rx="7" fill="#1d3a31" fill-opacity="0.6"/><rect x="810" y="552" width="150" height="14" rx="7" fill="#1d3a31" fill-opacity="0.35"/>
+  <path d="M1130 710 L1060 710 L1130 640 Z" fill="#1d3a31" fill-opacity=".22"/>
+</svg>
