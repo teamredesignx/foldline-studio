@@ -2,8 +2,6 @@ import Image from "next/image";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 
-const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-
 const work = [
   { t: "Harbor & Pine Dental", k: "Redesign · Booking", r: "+64% online bookings", img: "harbor-pine-dental" },
   { t: "Northgate Freight", k: "New build · Quote tool", r: "Quote time cut to 2 min", img: "northgate-freight" },
@@ -36,7 +34,7 @@ export default function Work() {
               <article className="group h-full rounded-3xl border border-line bg-paper p-3 md:border-0 md:bg-transparent md:p-0">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line md:aspect-[3/2]">
                   <Image
-                    src={`${base}/work/${w.img}.svg`}
+                    src={`/work/${w.img}.svg`}
                     alt={`${w.t}: fictitious sample project preview`}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 82vw"
