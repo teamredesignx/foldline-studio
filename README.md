@@ -33,7 +33,8 @@ npm run lint    # ESLint
 
 ## Deployment
 
-- Deployed on Vercel (team `teamredesignx`) as a normal Next.js project. No environment variables needed.
+- **Vercel** (team `teamredesignx`) builds it as a normal Next.js project. No environment variables needed.
+- **GitHub Pages** is deployed by `.github/workflows/pages.yml` on every push to `main`: a static export under `/foldline-studio`, switched on by `NEXT_PUBLIC_STATIC=1`.
 
 ## Layout
 
