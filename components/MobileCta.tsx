@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { site } from "@/content/site";
 
 /** Phones only: a floating "Book a call" pill that appears after the hero and hides at the contact form. */
 export default function MobileCta() {
@@ -22,14 +23,14 @@ export default function MobileCta() {
   const show = pastHero && !atContact;
   return (
     <a
-      href="#contact"
+      href={site.cta.href}
       tabIndex={show ? 0 : -1}
       aria-hidden={!show}
-      className={`fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center gap-2 rounded-full bg-flame px-6 py-3.5 text-sm font-semibold text-white shadow-[0_12px_30px_-8px_rgba(232,72,28,0.7)] transition duration-300 md:hidden ${
+      className={`fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold text-white shadow-[0_12px_30px_-8px_color-mix(in_srgb,var(--color-accent)_70%,transparent)] transition duration-300 md:hidden ${
         show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"
       }`}
     >
-      Book a call <span aria-hidden>→</span>
+      {site.cta.label} <span aria-hidden>→</span>
     </a>
   );
 }

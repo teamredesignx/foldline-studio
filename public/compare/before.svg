@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Before placeholder">
+  <rect width="1600" height="900" fill="#e4e4e4"/>
+  <rect width="1600" height="70" fill="#7a7a7a"/>
+  <g fill="#bdbdbd"><rect x="40" y="22" width="120" height="26"/><rect x="190" y="22" width="90" height="26"/><rect x="310" y="22" width="90" height="26"/><rect x="430" y="22" width="90" height="26"/><rect x="550" y="22" width="90" height="26"/></g>
+  <rect x="40" y="110" width="700" height="60" fill="#9a9a9a"/>
+  <g fill="#b0b0b0"><rect x="40" y="200" width="680" height="16"/><rect x="40" y="232" width="640" height="16"/><rect x="40" y="264" width="700" height="16"/><rect x="40" y="296" width="560" height="16"/><rect x="40" y="328" width="690" height="16"/><rect x="40" y="360" width="620" height="16"/></g>
+  <rect x="800" y="110" width="760" height="330" fill="#c4c4c4"/>
+  <g fill="#a8a8a8"><rect x="40" y="440" width="300" height="200"/><rect x="370" y="440" width="300" height="200"/><rect x="700" y="440" width="300" height="200"/><rect x="1030" y="440" width="300" height="200"/><rect x="1360" y="440" width="200" height="200"/></g>
+  <g fill="#8c8c8c"><rect x="40" y="680" width="1520" height="14"/><rect x="40" y="712" width="1400" height="14"/><rect x="40" y="744" width="1480" height="14"/><rect x="40" y="776" width="1200" height="14"/><rect x="40" y="808" width="1440" height="14"/></g>
+  <rect x="40" y="850" width="220" height="30" fill="#6e6e6e"/>
+</svg>

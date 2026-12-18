@@ -10,20 +10,24 @@ import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
+import { site } from "@/content/site";
 
+const on = site.sections;
+
+// Reorder or remove sections here. Copy and colours live in content/site.ts.
 export default function Home() {
   return (
     <>
       <Nav />
       <main>
         <Hero />
-        <Marquee />
-        <Services />
-        <Work />
-        <Process />
-        <About />
-        <Voices />
-        <Faq />
+        {on.marquee && <Marquee />}
+        {on.services && <Services />}
+        {on.work && <Work />}
+        {on.process && <Process />}
+        {on.about && <About />}
+        {on.testimonials && <Voices />}
+        {on.faq && <Faq />}
         <Contact />
       </main>
       <Footer />

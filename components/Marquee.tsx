@@ -1,23 +1,15 @@
-const sectors = [
-  "Dental clinics",
-  "Freight & logistics",
-  "Independent restaurants",
-  "Law firms",
-  "Physiotherapy",
-  "Coffee roasters",
-  "Schools & tutors",
-  "Builders & trades",
-];
+import { site } from "@/content/site";
 
 export default function Marquee() {
-  const row = [...sectors, ...sectors];
+  const { items, label } = site.marquee;
+  const row = [...items, ...items];
   return (
-    <div className="overflow-hidden border-y border-line bg-moss py-5 text-paper" aria-label="Sample sectors we design for">
+    <div className="-rotate-1 overflow-hidden bg-accent py-6 text-white" aria-label={label}>
       <div className="marquee flex w-max gap-12 whitespace-nowrap">
         {row.map((s, i) => (
-          <span key={i} className="flex items-center gap-12 font-display text-xl">
+          <span key={i} className="flex items-center gap-12 font-display text-4xl italic md:text-5xl">
             {s}
-            <span className="text-flame" aria-hidden>
+            <span className="text-highlight not-italic" aria-hidden>
               ✦
             </span>
           </span>

@@ -1,37 +1,30 @@
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
+import { site } from "@/content/site";
 
-const faqs = [
-  ["How long does a redesign take?", "In this sample, most small-business sites go from kickoff to launch in four to six weeks, with a first draft in two."],
-  ["Do I need to know anything technical?", "No. We explain things in plain words and handle hosting, redirects and the technical switch-over for you."],
-  ["Can my team edit the site afterwards?", "Yes. Text, photos and prices are editable without code. Bigger changes are covered by a simple care plan."],
-  ["What does it cost?", "These are sample figures only. A typical sample project would be quoted as a fixed price after a short call."],
-  ["Is Foldline a real studio?", "No. Foldline is a fictitious studio made by Team Redesign as a portfolio sample. Nothing here is an offer of services."],
-];
+const { label, title, items: faqs } = site.faq;
 
 export default function Faq() {
   return (
-    <section id="faq" className="bg-paper-deep px-5 py-24 md:px-10 md:py-32">
-      <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1fr_1.4fr]">
-        <SectionHead
-          label="Questions"
-          title={
-            <>
-              Good to <span className="text-flame">know.</span>
-            </>
-          }
-        />
+    <section id="faq" className="bg-paper-deep px-5 py-24 md:px-10 md:py-40">
+      <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
+        <div className="lg:sticky lg:top-28 lg:self-start">
+          <SectionHead label={label} title={title} />
+        </div>
         <Reveal>
-          <div className="divide-y divide-line border-y border-line">
+          <div className="divide-y divide-ink/15 border-y border-ink/15">
             {faqs.map(([q, a]) => (
-              <details key={q} className="group py-6">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-xl font-semibold md:text-2xl [&::-webkit-details-marker]:hidden">
+              <details key={q} className="group py-7">
+                <summary className="display flex cursor-pointer list-none items-center justify-between gap-6 text-3xl transition-colors hover:text-accent md:text-4xl [&::-webkit-details-marker]:hidden">
                   {q}
-                  <span className="text-2xl text-flame transition group-open:rotate-45" aria-hidden>
+                  <span
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-ink/25 font-sans text-xl transition group-open:rotate-45 group-open:border-accent group-open:bg-accent group-open:text-white"
+                    aria-hidden
+                  >
                     +
                   </span>
                 </summary>
-                <p className="mt-4 max-w-xl text-ink-soft">{a}</p>
+                <p className="mt-4 max-w-xl text-lg text-ink-soft">{a}</p>
               </details>
             ))}
           </div>
